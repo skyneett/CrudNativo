@@ -1,0 +1,14 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Carlitos y achury Bestplay</h1>
+    <p>Bienvenido a la aplicación de gestión de productos.</p>
+    <div class="mt-4">
+        <a class="btn btn-primary m-2" asp-controller="Productos" asp-action="Index">Ver productos</a>
+        <a class="btn btn-success m-2" asp-controller="Productos" asp-action="Create">Crear producto</a>
+        <a class="btn btn-warning m-2" asp-controller="Productos" asp-action="Edit" asp-route-id="1">Editar producto (ejemplo)</a>
+        <a class="btn btn-danger m-2" asp-controller="Productos" asp-action="Delete" asp-route-id="1">Eliminar producto (ejemplo)</a>
+    </div>
+</div>

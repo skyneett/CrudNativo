@@ -1,0 +1,36 @@
+﻿@model CrudNativo.Models.Producto
+
+<div class="container">
+    <div class="row">
+        <div class="col-sm-12">
+            <h3>Eliminar producto</h3>
+            <p class="text-danger">¿Estás seguro que deseas eliminar este producto?</p>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-sm-12">
+        <form asp-action="Delete" method="post">
+            <input type="hidden" asp-for="Id" />
+            <div class="mb-3">
+                <label>Nombre:</label>
+                <span class="form-control">@Model.Nombre</span>
+            </div>
+            <div class="mb-3">
+                <label>Precio:</label>
+                <span class="form-control">@Model.Precio.ToString("C")</span>
+            </div>
+            <div class="mb-3">
+                <label>Descripción:</label>
+                <span class="form-control">@Model.Descripcion</span>
+            </div>
+            <div class="mb-3">
+                <label>Fecha de creación:</label>
+                <span class="form-control">@Model.FechaCreacion.ToShortDateString()</span>
+            </div>
+            <button type="submit" class="btn btn-danger">Eliminar</button>
+            <a asp-action="Index" asp-controller="Productos" class="btn btn-secondary">Cancelar</a>
+        </form>
+    </div>
+</div>
